@@ -36,6 +36,7 @@
 * 주요 기술 선택 및 구조 변경 사항은 **ADR(Architecture Decision Record)** 로 남깁니다.
 
 <br/>
+
 ADR에는 다음을 포함합니다:
 
 1. Context (왜 이 결정이 필요한가)
