@@ -56,7 +56,6 @@
 설정 | 값 | 설명
 -- | -- | --
 "singleQuote" | true | 작은따옴표(single quote) 사용
-"semi" | false | 문장 끝에 세미콜론 사용 안 함
 "useTabs" | false | 들여쓰기에 탭 대신 공백(space) 사용
 "tabWidth" | 2 | 들여쓰기 너비를 공백 2개로 설정
 "printWidth" | 150 | 한 줄 최대 길이를 150자로 설정
@@ -64,32 +63,37 @@
 "arrowParens" | avoid | 매개변수 하나면 괄호 생략
 "endOfLine" | "auto" | 운영체제 기본 줄바꿈 방식 자동 사용
 플러그인 "prettier-plugin-tailwindcss" | 사용 | Tailwind CSS 클래스 자동 정렬
-플러그인 "prettier-plugin-sort-imports" | 사용 | import 문 자동 정렬
 
 <br/>
 
-### ESlint
+### Frontend ESlint
 
-| 항목  | 설정 값  | 설명   |
-| --------- | --------------- | ------------ |
-| **ESLint 버전** | 최신 (`ecmaVersion: 'latest'`)  | 최신 ECMAScript 기능을 분석하도록 설정  |
-| **파서 옵션**  | `sourceType: 'module'` | ES Module 사용  |
-| **플러그인** | `@typescript-eslint`, `import`, `simple-import-sort`, `prettier` | TS 분석·정렬·형식검사 기능 제공 |
-| **Node Builtins 정렬**   | 활성화   | Node 내장 모듈을 최상단 그룹에 배치  |
-| **패키지 정렬**  | 활성화    | npm 패키지 import들을 자동 정렬   |
-| **내부 패키지 정렬** | `packages/` 우선 정렬  | 모노레포 구조 기준 그룹화  |
-| **Side-effect import 처리**  | 활성화     | `import './reset.css'` 같은 케이스 감지 |
-| **Relative import 정렬 규칙**  | 활성화     | `../`, `./` 등 경로 단계 별로 자동 정렬   |
-| **스타일 파일 정렬**   | `.css`, `.scss`     | 스타일 파일 import는 마지막    |
-| **타입 선언 import 분리**   | `*.d.ts`    | 타입 선언 파일을 마지막 그룹으로 분리  |
-| **prettier/prettier**  | `error`   | Prettier 형식 불일치 → 오류 처리          |
-| **simple-import-sort/imports** | `error`  | import 문 모두 정렬 강제  |
-| **simple-import-sort/exports** | `error`      | export 정렬 강제   |
-| **no-explicit-any**  | `warn`    | any 사용을 경고 레벨로 표시      |
-| **arrow-body-style**   | `['error', 'as-needed']`     | 불필요한 중괄호 제거  |
-| **prefer-arrow-callback**  | `['error']`  | 콜백은 화살표 함수로 통일    |
-| **글로벌 환경**   | FE: browser / BE: node  | frontend, backend 각각의 환경을 명확히 설정 |
-| **ignore 설정**  | `node_modules`, `.yarn`, `public`, `dist`, `logs` | 린팅 제외 디렉토리  |
+항목 | 설정 | 설명
+-- | -- | --
+import 정렬 | simple-import-sort | 그룹 기반 자동 정렬
+prettier/prettier | error | 포맷 불일치 → 오류
+no-explicit-any | warn | any 사용 경고
+no-unused-vars | error | _ prefix는 허용
+consistent-type-imports | error | import type 강제
+no-console | warn | warn/error/info만 허용
+arrow-body-style | as-needed | 불필요한 {} 제거
+prefer-arrow-callback | error | 콜백은 화살표 함수
+prefer-const | error | const 우선 사용
+
+### Backend Eslint
+
+항목 | 설정 | 설명
+-- | -- | --
+Node builtins 최상단 | 활성화 | fs, path 등 최상단
+import 정렬 | simple-import-sort | 그룹 기반 정렬
+prettier/prettier | error | 포맷 불일치 차단
+no-explicit-any | warn | any 경고
+no-unused-vars | error | _ 허용
+consistent-type-imports | error | 타입 import 강제
+no-console | off | Nest 로깅 허용
+arrow-body-style | as-needed | 코드 간결화
+prefer-arrow-callback | error | 콜백 통일
+prefer-const | error | const 우선
 
 <br/>
 
