@@ -4,6 +4,8 @@
 
 ## 🌳 기본 전략
 Trunk Base Development + Dev 전략을 활용합니다.
+- `main` → Production 배포 브랜치
+- `dev` → Staging 배포 브랜치
 
 ```mermaid
 %%{init: {
@@ -71,6 +73,19 @@ gitGraph
     checkout main
     merge dev id:"Release v0.2" tag:"v0.2.0"
 ```
+
+## 🌍 배포 전략 (Environment Strategy)
+브랜치 | 환경 | 설명
+-- | -- | --
+main | Production | 제 사용자 환경에 배포되는 안정 버전
+dev | Staging | 통합 테스트 및 QA 환경
+feature/*, fix/* | Local | 개인 작업 브랜치
+
+1. `main`은 항상 **배포 가능한 상태**를 유지합니다.
+2. `main`에는 직접 커밋하지 않습니다.
+3. `dev`는 `staging` 서버에 자동 배포됩니다.
+4. 기능 통합 및 QA는 `dev`에서 진행합니다.
+5. `staging` 검증 완료 후 `dev` → `main` 병합합니다.
 
 <br/>
 
