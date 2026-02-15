@@ -1,4 +1,4 @@
-> JamPlay는 **Frontend / Backend가 분리된 멀티 프로젝트 구조**를 따릅니다.
+> **Frontend / Backend가 분리된 멀티 프로젝트 구조**를 따릅니다.
 
 <br>
 
