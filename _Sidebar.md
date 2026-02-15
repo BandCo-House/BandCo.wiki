@@ -28,4 +28,4 @@
 
 
 ## 📅 Archive
-- [[2026‐02‐15 회의록]]
+- [2026‐02‐15 회의록](https://chaen-notio.notion.site/Goal-2fded971258f81838092f813a02df069?source=copy_link)
