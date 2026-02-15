@@ -9,6 +9,7 @@
 
 ## 📜 Team Rule
 - [[🎯 Goal]]
+- [[📜 Ground Rule]]
 - [[🌿 Branch Strategy]]
 - [[🤝 Convention]]
 
