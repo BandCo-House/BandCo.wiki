@@ -23,6 +23,7 @@
 
 ## 📚 Study & ADR
 - [[ADR‐001: 커밋티즌 도입]]
+- [[ADR-002: PostgreSQL 도입 제안]]
 
 ---
 
