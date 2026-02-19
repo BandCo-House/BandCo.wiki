@@ -30,4 +30,4 @@
 
 ## 📅 Archive
 - [2026‐02‐15 회의록](https://chaen-notio.notion.site/308ed971258f801c86a3d6b19f8ac455)
-- [2026-02-19 회의록](https://chaen-notio.notion.site/thursday-30ced971258f800b8b29de139feef5a9)
+- [2026-02-19 회의록](https://chaen-notio.notion.site/30ced971258f800b8b29de139feef5a9)
