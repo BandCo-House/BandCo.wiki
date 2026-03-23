@@ -24,7 +24,7 @@
 <br>
 
 ## 👨‍👩‍👧‍👦 팀원 소개
-|             채원               |                  지찬                |               준혁               |                준환                |                승희                |
-| :----------------------------------: | :----------------------------------: | :-----------------------------: | :--------------------------------: | :--------------------------------: |
-| [<img src="https://github.com/pcwadarong.png" width="100px">](https://github.com/pcwadarong) | [<img src="https://github.com/JichanPark12.png" width="100px">](https://github.com/JichanPark12) | [<img src="https://github.com/njm1250.png" width="100px">](https://github.com/njm1250) | [<img src="https://github.com/DevJunz.png" width="100px">](https://github.com/DevJunz) | [<img src="https://github.com/sseung63-eng.png" width="100px">](https://github.com/sseung63-eng) |
-| Frontend | Frontend | Backend | Backend | Design |
+|             채원               |                  지찬                |               준혁               |                준환                |                승희                |                단비                |
+| :----------------------------------: | :----------------------------------: | :-----------------------------: | :--------------------------------: | :--------------------------------: | :--------------------------------: |
+| [<img src="https://github.com/pcwadarong.png" width="100px">](https://github.com/pcwadarong) | [<img src="https://github.com/JichanPark12.png" width="100px">](https://github.com/JichanPark12) | [<img src="https://github.com/njm1250.png" width="100px">](https://github.com/njm1250) | [<img src="https://github.com/DevJunz.png" width="100px">](https://github.com/DevJunz) | [<img src="https://github.com/sseung63-eng.png" width="100px">](https://github.com/sseung63-eng) | [<img src="https://github.com/moockmoock.png" width="100px">](https://github.com/moockmoock) |
+| Frontend | Frontend | Backend | Backend | Design | Design |
